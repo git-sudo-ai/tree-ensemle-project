@@ -2,7 +2,6 @@
 
 Проект по бинарной классификации подписки клиентов на срочный депозит.
 
-- **Вариант:** № 4
 - **Данные:** Банковский маркетинг, набор UCI № 222 — https://archive.ics.uci.edu/dataset/222/bank+marketing
 - **Модели:** дерево решений, random forest, gradient boosting и voting
 
